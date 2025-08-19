@@ -8,8 +8,9 @@ export const Gallery = (props) => {
         <div className="section-title">
           <h2>Gallery</h2>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit duis sed
-            dapibus leonec.
+            Chúng tôi luôn cung cấp cho khách hàng những sản phẩm tốt
+       
+              Đây là một số sản phẩm nổi bật của chúng tôi.
           </p>
         </div>
         <div className="row">
